@@ -5,6 +5,8 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "jinja2>=3.1.6",
+    "matplotlib>=3.11.2",
     "numpy>=2.4.6",
     "pandas>=3.1.2",
     "pyarrow>=26.0.1",
