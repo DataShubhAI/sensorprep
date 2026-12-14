@@ -1,7 +1,7 @@
 [project]
 name = "sensorprep"
 version = "0.1.0"
-description = "Add your description here"
+description = "Interactive human-in-the-loop preprocessor for multimodal time-series and sensor datasets."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
@@ -11,6 +11,7 @@ dependencies = [
     "pandas>=3.1.2",
     "pyarrow>=26.0.1",
     "pydantic>=2.14.4",
+    "pydantic-ai>=2.81.0",
     "pyyaml>=6.0.4",
     "questionary>=2.1.1",
     "rich>=15.0.0",
@@ -29,3 +30,11 @@ dev = [
 ]
 [project.scripts]
 sensorprep = "sensorprep.cli:app"
+
+[tool.ruff.lint]
+ignore = ["B008", "BLE001"]
+
+[project.urls]
+Homepage = "https://github.com/DataShubhAI/sensorprep"
+Repository = "https://github.com/DataShubhAI/sensorprep"
+Issues = "https://github.com/DataShubhAI/sensorprep/issues"
