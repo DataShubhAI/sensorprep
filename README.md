@@ -99,7 +99,7 @@ Every run writes four self-contained artifacts to `sensorprep_output/` (customiz
 ## Development
 
 ```bash
-git clone [https://github.com/DataShubhAI/sensorprep.git](https://github.com/DataShubhAI/sensorprep.git)
+git clone https://github.com/DataShubhAI/sensorprep.git
 cd sensorprep
 uv sync
 uv run pytest
